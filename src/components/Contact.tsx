@@ -7,7 +7,8 @@ export function Contact() {
   return (
     <Section id="contact" title="Contact">
       <p className={styles.text}>
-        Open to frontend and React roles. The quickest way to reach me is email.
+        Open to full-stack, frontend, backend and AI product roles. The quickest way to reach me is
+        email.
       </p>
       <div className={btn.row}>
         <a className={`${btn.button} ${btn.primary}`} href={`mailto:${profile.email}`}>

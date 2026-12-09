@@ -32,7 +32,19 @@ export const skills: SkillGroup[] = [
   { label: 'Mobile', items: ['React Native', 'Expo', 'EAS Build & Update', 'Push notifications'] },
   {
     label: 'Backend',
-    items: ['Node.js', 'Express', 'Django REST Framework', 'MongoDB', 'Firebase'],
+    items: [
+      'Node.js',
+      'Express',
+      'Python',
+      'Django',
+      'Django REST Framework',
+      'REST API design',
+      'MongoDB',
+      'Firebase',
+    ],
   },
-  { label: 'AI tools', items: ['Cursor', 'Claude Code', 'Transformers.js (in-browser ML)'] },
+  {
+    label: 'AI',
+    items: ['LLM integration', 'Transformers.js (in-browser ML)', 'Cursor', 'Claude Code'],
+  },
 ];
