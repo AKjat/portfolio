@@ -45,6 +45,11 @@ export const skills: SkillGroup[] = [
   },
   {
     label: 'AI',
-    items: ['LLM integration', 'Transformers.js (in-browser ML)', 'Cursor', 'Claude Code'],
+    items: [
+      'Transformers.js (in-browser ML)',
+      'Embeddings & semantic matching',
+      'Cursor',
+      'Claude Code',
+    ],
   },
 ];
