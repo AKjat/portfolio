@@ -1,0 +1,38 @@
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.65rem 1.15rem;
+  border-radius: 999px;
+  border: 1px solid var(--accent);
+  font-weight: 600;
+  font-size: 0.95rem;
+  text-decoration: none;
+  transition:
+    background 0.15s ease,
+    color 0.15s ease;
+}
+
+.primary {
+  background: var(--accent);
+  color: var(--bg);
+
+  &:hover {
+    background: color-mix(in srgb, var(--accent) 85%, var(--text));
+  }
+}
+
+.secondary {
+  background: transparent;
+  color: var(--accent);
+
+  &:hover {
+    background: var(--accent-soft);
+  }
+}

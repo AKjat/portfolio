@@ -1,0 +1,22 @@
+.section {
+  padding: 4.5rem 0;
+}
+
+.alt {
+  background: var(--bg-alt);
+}
+
+.title {
+  font-size: 1.6rem;
+  margin-bottom: 1.75rem;
+
+  &::after {
+    content: '';
+    display: block;
+    width: 2.5rem;
+    height: 3px;
+    margin-top: 0.6rem;
+    border-radius: 2px;
+    background: var(--accent);
+  }
+}
