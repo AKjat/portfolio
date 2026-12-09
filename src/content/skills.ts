@@ -20,6 +20,7 @@ export const skills: SkillGroup[] = [
     items: [
       'Jest',
       'React Testing Library',
+      'Playwright',
       'Storybook',
       'Git',
       'GitHub Actions CI/CD',
@@ -33,5 +34,5 @@ export const skills: SkillGroup[] = [
     label: 'Backend',
     items: ['Node.js', 'Express', 'Django REST Framework', 'MongoDB', 'Firebase'],
   },
-  { label: 'AI tools', items: ['Cursor', 'Claude Code', 'LLM APIs'] },
+  { label: 'AI tools', items: ['Cursor', 'Claude Code', 'Transformers.js (in-browser ML)'] },
 ];
