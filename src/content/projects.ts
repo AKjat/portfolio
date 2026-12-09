@@ -72,7 +72,7 @@ export const projects: Project[] = [
       'Keeping a payment secret on the server only, with serverless functions that run the same locally and on Vercel.',
     ],
     repo: 'https://github.com/AKjat/checkout-kit',
-    demo: 'https://checkout-kit-puce.vercel.app',
+    demo: 'https://akshit-checkout-kit.vercel.app',
   },
   {
     slug: 'job-fit',
@@ -94,7 +94,7 @@ export const projects: Project[] = [
       'When rules are enough and when meaning-based matching adds value.',
     ],
     repo: 'https://github.com/AKjat/job-fit',
-    demo: 'https://job-fit-gilt.vercel.app',
+    demo: 'https://akshit-job-fit.vercel.app',
   },
 ];
 
